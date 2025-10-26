@@ -1,0 +1,98 @@
+
+body {
+    background-color: #F7ECDE;
+}
+h1 {
+    font-family: pacifico;
+    font-size: 3.125rem;
+    font-weight: 500;
+    position: relative;
+
+}
+h1::after {
+    content: "";
+    width: 100%;
+    height: 25%;
+    background-color: #FEC260;
+    position: absolute;
+    bottom: 5px;
+    left: 0;
+    z-index: -1;
+    transition: all .5s;
+}
+h1:hover::after {
+    height: 60%;
+}
+.bookmark{
+    border-top: 2px dotted black;
+    border-bottom: 2px dotted black
+}
+
+.bookmark .adress {
+    font-family: righteous;
+    font-weight: 500;
+    font-size: 1.56rem;
+    background-image: linear-gradient(to right, #3ca55c, #b5ac49);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+}
+
+.bookmark button {
+    background-color: #d1512d;
+    font-family: pt-reg;
+    transition: all .3s;
+}
+
+.bookmark button:hover {
+    background-color: #a03315;
+}
+
+.bookmark label {
+    font-family: pt-bold;
+    font-weight: 600;
+}
+
+.bookmark input:focus {
+    font-family: pt-reg;
+    border-color: #d99c39;
+    box-shadow: 0 0 0 0.25rem #fec26055;
+}
+
+.bookmark .message-header span {
+    width: 20px;
+    height: 20px;
+}
+
+.bookmark-table th {
+    font-family: pt-bold;
+    font-weight: 700;
+}
+
+.bookmark-table td {
+    font-family: pt-reg;
+    border-top: 1px solid #dee2e6;
+}
+
+.bookmark-table .visit {
+    background-color: #9eb23b;
+    transition: all .3s;
+    border-color: transparent;
+}
+
+.bookmark-table .visit:hover {
+    background-color: #8a9e23;
+    border: 1px solid #6e8018;
+}
+
+.bookmark-table .delete {
+    background-color: #eb1d36;
+    transition: all .3s;
+    border-color: transparent;
+}
+
+.bookmark-table .delete:hover {
+    background-color: #d30820;
+    border: 1px solid #ba081d;
+}

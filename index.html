@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookmark</title>
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./webfonts/">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<!-- d-flex flex-column justify-content-center align-items-center -->
+<body>
+    <div class="container text-center">
+        <h1 class="my-5 d-inline-blok">Bookmarker</h1>
+    
+    <div class="bookmark my-3 pt-2 pb-4 w-100 text-center">
+        <h2 class="adress d-inline-block mt-2 mb-4"> <i class="fa-solid fa-bookmark"></i> Bookmark your favorite sites <i class="fa-solid fa-bookmark"></i></h2>
+    <div class="content px-3">
+        <label for="nameSite" class="d-block text-start">
+            <i class="fa-solid fa-book-bookmark pe-2"></i>
+            Site Name
+        </label>
+        <input type="text" placeholder="Bookmark Name" id="siteName" class="content1 w-100 mt-2 mb-3 d-block">
+        <label for="siteUrl" class="d-block text-start">
+            <i class="fa-solid fa-link pe-2"></i>
+            Site URL
+        </label>
+        <input  type="url" placeholder="Website URL" id="siteUrl" class="content2 w-100 mt-2 mb-3 d-block">
+        <button onclick="addBookmark()" class="btn px-5 text-white" id="btnSubmit">Submit</button>
+        <div id="message" class="message-alert d-none position-absolute start-0 top-0 w-100 h-100 d-flex justify-content-center align-items-center">
+            <div class="message-content bg-white p-4 rounded-2 shadow-lg text-start">
+                <header class="message-header w-100 d-flex justify-content-center align-items-center mb-4">
+                    <div class="circles d-flex">
+                        <span class="bg-danger rounded-circle me-2"></span>
+                        <span class="bg-warning rounded-circle me-2"></span>
+                        <span class="bg-success rounded-circle me-2"></span>
+                    </div>
+                    <button onclick=closeMessage(); class="btn bg-transparent border-0" id="message">
+                        <i class="fa-solid fa-xmark close fs-3"></i>
+                    </button>
+
+                </header>
+                <p class="m-0 pb-2">Site Name or Url is not valid, Please follow the <br> rules below :</p>
+                <ol class="rules list-unstyled m-0">
+                    <li>
+                        <i class="fa-regular fa-circle-right p-2"></i>
+                        Site name must contain at least 3 characters
+                    </li>
+                    <li>
+                        <i class="fa-regular fa-circle-right p-2"></i>
+                        Site URL must be a valid one
+                    </li>
+
+                </ol>
+
+            </div>
+
+
+        </div>
+    </div>
+    </div>
+
+
+    <div class="bookmark-table w-100 my-4">
+        <table class="w-100 bg-white text-center">
+            <thead>
+                <tr class="">
+                    <th class="py-2">index</th>
+                    <th class="">Website Name</th>
+                    <th class="">Visit</th>
+                    <th class="">Delete</th>
+                </tr>
+            </thead>
+            <tbody id="body-table"></tbody>
+        </table>
+    </div>
+    </div>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+</html>
